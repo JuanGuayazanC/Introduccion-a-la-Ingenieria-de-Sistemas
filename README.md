@@ -37,6 +37,10 @@ El curso es una introducción general a la carrera y a la disciplina de ingenier
 
 Oswaldo Castillo Navetty.
 
+## Cosas a tener en cuenta
+
+- Cada submódulo es un repositorio independiente con su propio historial y README.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes (tareas y proyecto), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
