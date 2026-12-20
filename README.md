@@ -10,7 +10,7 @@ Cada submódulo es un repositorio independiente con su propio historial de commi
 Decanatura de Ingeniería de Sistemas (ISIS)  
 Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
-**Profesor:** OSWALDO CASTILLO NAVETTY  
+**Profesores:** JENNIFER XIOMARA BARAJAS OLIVEROS y OSWALDO CASTILLO NAVETTY  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
 ## Estructura del proyecto
